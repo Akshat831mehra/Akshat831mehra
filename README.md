@@ -139,16 +139,6 @@ flowchart LR
   <img src="https://streak-stats.demolab.com?user=Akshat831mehra&hide_border=true&background=0b1220&ring=14b8a6&fire=2dd4bf&currStreakLabel=2dd4bf&sideLabels=cbd5e1&currStreakNum=ffffff&sideNums=ffffff&dates=94a3b8" alt="streak" />
 </div>
 
-## 🐍 Contribution Snake
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akshat831mehra/Akshat831mehra/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Akshat831mehra/Akshat831mehra/output/github-snake.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Akshat831mehra/Akshat831mehra/output/github-snake.svg" />
-  </picture>
-</div>
-
 ## 🤝 Let's Connect
 
 Ask me about **Terraform, AWS, Kubernetes, CI/CD pipelines, and Linux**. I'm open to DevOps and cloud collaboration.
