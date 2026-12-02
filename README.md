@@ -31,7 +31,7 @@ akshat-mehra
 
 $ cat about.txt
 role        : DevOps Engineer @ Zentek Infosoft
-experience  : 1.4+ years (AWS, Kubernetes, CI/CD, Terraform)
+experience  : 1.5+ years (AWS, Kubernetes, CI/CD, Terraform)
 certified   : RHCSA · RHCE · Red Hat Containers Specialist · OCI Foundations · OCI DevOps Professional
 education   : B.Tech CSE, The ICFAI University Jaipur (2021 – 2025)
 based_in    : Jaipur, India
